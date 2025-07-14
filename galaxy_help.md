@@ -2,6 +2,7 @@
 description: Tool to convert FITS files to TIFF
 long_description: Tool to convert FITS files to TIFF
 additional_files:
+- '*.fits'
 ---
 
 
